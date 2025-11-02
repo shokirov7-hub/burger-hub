@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Burger-hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-950 text-white">
+    <!-- 🔹 Navbar + Hero Section (Feane Style with Background Image) -->
+    <header class="bg-black bg-opacity-90 sticky top-0 z-50">
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between py-4 px-6"
+      >
+        <!-- 🍔 Brand -->
+        <h1 class="text-2xl font-serif italic text-white">Feane</h1>
+
+        <!-- 🌐 Navigation -->
+        <nav class="hidden md:flex space-x-8 text-gray-300">
+          <a href="#" class="text-yellow-400">HOME</a>
+          <a href="#menu" class="hover:text-yellow-400">MENU</a>
+          <a href="#about" class="hover:text-yellow-400">ABOUT</a>
+          <a href="#book" class="hover:text-yellow-400">BOOK TABLE</a>
+        </nav>
+
+        <!-- 🛒 Icons and Button -->
+        <div class="flex items-center space-x-4">
+          <button class="text-white hover:text-yellow-400">
+            <i class="fas fa-user"></i>
+          </button>
+          <button class="text-white hover:text-yellow-400">
+            <i class="fas fa-shopping-cart"></i>
+          </button>
+          <button class="text-white hover:text-yellow-400">
+            <i class="fas fa-search"></i>
+          </button>
+          <button
+            class="bg-yellow-400 text-black font-semibold px-5 py-2 rounded-full hover:bg-yellow-500 transition"
+          >
+            Order Online
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 🔹 Hero Section with Background Image -->
+    <section
+      class="relative bg-cover bg-center bg-no-repeat text-white"
+      style="
+        background-image: url('./008c400b1eeb2578ed1a6a8d4d189f29e3e322f6\ \(1\).jpg');
+      "
+    >
+      <!-- 🔸 Overlay -->
+      <div class="absolute inset-0 bg-black bg-opacity-70"></div>
+
+      <!-- 🔸 Content -->
+      <div
+        class="relative max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between px-6 py-32"
+      >
+        <!-- 📝 Text Content -->
+        <div class="md:w-1/2 space-y-6 text-left">
+          <h2 class="text-4xl md:text-5xl font-serif italic">
+            Fast Food Restaurant
+          </h2>
+          <p class="text-gray-200 leading-relaxed">
+            Doloremque, itaque aperiam facilis rerum, commodi, temporibus
+            sapiente ad mollitia laborum quam quisquam esse error unde. Tempora
+            ex doloremque, labore, sunt repellat dolore, iste magni quos nihil
+            ducimus libero ipsam.
+          </p>
+          <button
+            class="bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-500 transition"
+          >
+            Order Now
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Font Awesome Icons -->
+    <script
+      src="https://kit.fontawesome.com/a2e0e6b5a7.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- 🔹 Specials -->
+    <!-- 🔹 Special Offers -->
+    <section class="max-w-6xl mx-auto py-20 px-6 text-center">
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Offer 1 -->
+        <div
+          class="flex items-center justify-between bg-gray-900 p-6 rounded-2xl shadow-lg hover:shadow-yellow-400/20 transition"
+        >
+          <div class="flex items-center gap-6">
+            <div class="relative">
+              <img
+                src="./3d9db0dca300dc906b140a865f4736a9dcc03365.jpg"
+                alt="Burger Offer"
+                class="w-28 h-28 rounded-full object-cover border-4 border-yellow-400"
+              />
+            </div>
+            <div class="text-left">
+              <h3 class="text-xl font-serif text-yellow-400 mb-1">
+                Tasty Thursdays
+              </h3>
+              <p class="text-3xl font-semibold text-white mb-2">
+                20% <span class="text-lg font-normal">off</span>
+              </p>
+              <button
+                class="bg-yellow-400 text-black font-semibold px-5 py-2 rounded-full flex items-center gap-2 hover:bg-yellow-500 transition"
+              >
+                Order Now <span>🛒</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Offer 2 -->
+        <div
+          class="flex items-center justify-between bg-gray-900 p-6 rounded-2xl shadow-lg hover:shadow-yellow-400/20 transition"
+        >
+          <div class="flex items-center gap-6">
+            <div class="relative">
+              <img
+                src="./b51a3d18accd4da10421361df34357f3e3bb857b.jpg"
+                alt="Pizza Offer"
+                class="w-28 h-28 rounded-full object-cover border-4 border-yellow-400"
+              />
+            </div>
+            <div class="text-left">
+              <h3 class="text-xl font-serif text-yellow-400 mb-1">
+                Pizza Days
+              </h3>
+              <p class="text-3xl font-semibold text-white mb-2">
+                15% <span class="text-lg font-normal">off</span>
+              </p>
+              <button
+                class="bg-yellow-400 text-black font-semibold px-5 py-2 rounded-full flex items-center gap-2 hover:bg-yellow-500 transition"
+              >
+                Order Now <span>🛒</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔹 Menu -->
+    <!-- 🔹 Menu -->
+    <section class="max-w-6xl mx-auto py-16 px-4 text-center">
+      <h2 class="text-3xl font-serif mb-10">Our Menu</h2>
+
+      <div class="flex flex-wrap justify-center gap-3 mb-10">
+        <button
+          class="filter-btn bg-yellow-400 text-black px-4 py-2 rounded-full font-semibold"
+          data-category="all"
+        >
+          All
+        </button>
+        <button
+          class="filter-btn px-4 py-2 border border-gray-600 rounded-full hover:bg-yellow-400 hover:text-black"
+          data-category="burger"
+        >
+          Burgers
+        </button>
+        <button
+          class="filter-btn px-4 py-2 border border-gray-600 rounded-full hover:bg-yellow-400 hover:text-black"
+          data-category="pizza"
+        >
+          Pizza
+        </button>
+        <button
+          class="filter-btn px-4 py-2 border border-gray-600 rounded-full hover:bg-yellow-400 hover:text-black"
+          data-category="pasta"
+        >
+          Pasta
+        </button>
+        <button
+          class="filter-btn px-4 py-2 border border-gray-600 rounded-full hover:bg-yellow-400 hover:text-black"
+          data-category="fries"
+        >
+          Fries
+        </button>
+      </div>
+
+      <div
+        id="menu-grid"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"
+      >
+        <!-- Burger -->
+        <div
+          class="menu-item bg-gray-900 p-6 rounded-2xl"
+          data-category="burger"
+        >
+          <img
+            src="./1.png"
+            alt="Classic Burger"
+            class="rounded-xl h-48 w-full object-cover mb-4"
+          />
+          <h3 class="text-xl font-semibold">Delicious Pizza</h3>
+          <p class="text-gray-400 text-sm mt-2 mb-4">
+            Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+            velit, magnam voluptatem repellendus sed eaque
+          </p>
+          <div class="flex justify-between items-center">
+            <span class="text-yellow-400 font-semibold">$20</span>
+            <button class="bg-yellow-400 text-black px-3 py-2 rounded-full">
+              🛒
+            </button>
+          </div>
+        </div>
+
+        <!-- Pizza -->
+        <div
+          class="menu-item bg-gray-900 p-6 rounded-2xl"
+          data-category="pizza"
+        >
+          <img
+            src="./2.png"
+            alt="Margherita Pizza"
+            class="rounded-xl h-48 w-full object-cover mb-4"
+          />
+          <h3 class="text-xl font-semibold">Delicious Burger</h3>
+          <p class="text-gray-400 text-sm mt-2 mb-4">
+            Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+            velit, magnam voluptatem repellendus sed eaque
+          </p>
+          <div class="flex justify-between items-center">
+            <span class="text-yellow-400 font-semibold">$15</span>
+            <button class="bg-yellow-400 text-black px-3 py-2 rounded-full">
+              🛒
+            </button>
+          </div>
+        </div>
+
+        <!-- Pasta -->
+        <div
+          class="menu-item bg-gray-900 p-6 rounded-2xl"
+          data-category="pasta"
+        >
+          <img
+            src="./3.png"
+            alt="Alfredo Pasta"
+            class="rounded-xl h-48 w-full object-cover mb-4"
+          />
+          <h3 class="text-xl font-semibold">Delicious Pizza</h3>
+          <p class="text-gray-400 text-sm mt-2 mb-4">
+            Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+            velit, magnam voluptatem repellendus sed eaque
+          </p>
+          <div class="flex justify-between items-center">
+            <span class="text-yellow-400 font-semibold">$17</span>
+            <button class="bg-yellow-400 text-black px-3 py-2 rounded-full">
+              🛒
+            </button>
+          </div>
+        </div>
+
+        <!-- Fries -->
+        <div
+          class="menu-item bg-gray-900 p-6 rounded-2xl"
+          data-category="fries"
+        >
+          <img
+            src="./4.png"
+            alt="Crispy Fries"
+            class="rounded-xl h-48 w-full object-cover mb-4"
+          />
+          <h3 class="text-xl font-semibold">Delicious Pasta</h3>
+          <p class="text-gray-400 text-sm mt-2 mb-4">
+            Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+            velit, magnam voluptatem repellendus sed eaque
+          </p>
+          <div class="flex justify-between items-center">
+            <span class="text-yellow-400 font-semibold">$18</span>
+            <button class="bg-yellow-400 text-black px-3 py-2 rounded-full">
+              🛒
+            </button>
+          </div>
+        </div>
+
+        <!-- Combo -->
+        <div
+          class="menu-item bg-gray-900 p-6 rounded-2xl"
+          data-category="combo"
+        >
+          <img
+            src="./5.png"
+            alt="Burger Combo"
+            class="rounded-xl h-48 w-full object-cover mb-4"
+          />
+          <h3 class="text-xl font-semibold">French Fries</h3>
+          <p class="text-gray-400 text-sm mt-2 mb-4">
+            Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+            velit, magnam voluptatem repellendus sed eaque
+          </p>
+          <div class="flex justify-between items-center">
+            <span class="text-yellow-400 font-semibold">$10</span>
+            <button class="bg-yellow-400 text-black px-3 py-2 rounded-full">
+              🛒
+            </button>
+          </div>
+        </div>
+
+        <!-- Dessert -->
+        <div
+          class="menu-item bg-gray-900 p-6 rounded-2xl"
+          data-category="dessert"
+        >
+          <img
+            src="./6.png"
+            alt="Chocolate Dessert"
+            class="rounded-xl h-48 w-full object-cover mb-4"
+          />
+          <h3 class="text-xl font-semibold">Delicious Pizza</h3>
+          <p class="text-gray-400 text-sm mt-2 mb-4">
+            Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+            velit, magnam voluptatem repellendus sed eaque
+          </p>
+          <div class="flex justify-between items-center">
+            <span class="text-yellow-400 font-semibold">$8</span>
+            <button class="bg-yellow-400 text-black px-3 py-2 rounded-full">
+              🛒
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔹 About Section (We Are Feane Style) -->
+    <section class="bg-gray-950 text-white py-20 px-6">
+      <div
+        class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10"
+      >
+        <!-- 🍔 Burger Image -->
+        <div class="md:w-1/2 flex justify-center">
+          <img
+            src="./7fb0c04e29cefee057d3cb6db40b490b7257045d.png"
+            alt="Burger Layers"
+            class="w-96 md:w-[420px] drop-shadow-2xl"
+          />
+        </div>
+
+        <!-- 📝 Text Section -->
+        <div class="md:w-1/2">
+          <h2 class="text-3xl font-serif mb-6 italic">We Are Feane</h2>
+          <p class="text-gray-300 mb-8 leading-relaxed">
+            There are many variations of passages of Lorem Ipsum available, but
+            the majority have suffered alteration in some form, by injected
+            humour, or randomised words which don’t look even slightly
+            believable. If you are going to use a passage of Lorem Ipsum, you
+            need to be sure there isn’t anything embarrassing hidden in the
+            middle of text.
+          </p>
+          <button
+            class="bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-500 transition"
+          >
+            Read More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔹 Book a Table -->
+    <section class="bg-white py-20">
+      <div
+        class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <!-- Form -->
+        <div>
+          <h2 class="text-3xl font-serif text-gray-900 mb-8">Book A Table</h2>
+          <form class="space-y-4">
+            <input
+              type="text"
+              placeholder="Your Name"
+              class="w-full border border-gray-300 px-4 py-3 rounded-md focus:ring-2 focus:ring-yellow-400 focus:outline-none text-gray-900"
+            />
+            <input
+              type="text"
+              placeholder="Phone Number"
+              class="w-full border border-gray-300 px-4 py-3 rounded-md focus:ring-2 focus:ring-yellow-400 focus:outline-none text-gray-900"
+            />
+            <input
+              type="email"
+              placeholder="Your Email"
+              class="w-full border border-gray-300 px-4 py-3 rounded-md focus:ring-2 focus:ring-yellow-400 focus:outline-none text-gray-900"
+            />
+            <select
+              class="w-full border border-gray-300 px-4 py-3 rounded-md focus:ring-2 focus:ring-yellow-400 focus:outline-none text-gray-900"
+            >
+              <option>How many persons?</option>
+              <option>1 Person</option>
+              <option>2 Persons</option>
+              <option>3 Persons</option>
+              <option>4+ Persons</option>
+            </select>
+            <input
+              type="date"
+              class="w-full border border-gray-300 px-4 py-3 rounded-md focus:ring-2 focus:ring-yellow-400 focus:outline-none text-gray-900"
+            />
+            <button
+              type="submit"
+              class="bg-yellow-400 text-black font-semibold px-6 py-3 rounded-full hover:bg-yellow-500 transition w-full text-gray-900"
+            >
+              BOOK NOW
+            </button>
+          </form>
+        </div>
+
+        <!-- Map -->
+        <div class="w-full h-[420px] rounded-2xl overflow-hidden shadow-lg">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2995.610613418827!2d69.24007327674088!3d41.29949577131161!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b3b9dca3ef7%3A0xf5a56a002c158d2!2sTashkent%2C%20Uzbekistan!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s"
+            width="100%"
+            height="100%"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔹 Testimonials -->
+    <section class="bg-gray-950 py-20 text-center text-white">
+      <h2 class="text-3xl font-serif mb-12">What Says Our Customers</h2>
+
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 px-6">
+        <!-- Testimonial 1 -->
+        <div class="relative bg-gray-900 p-8 rounded-2xl shadow-lg">
+          <p class="text-gray-300 mb-6">
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam."
+          </p>
+          <div class="flex items-center justify-center mt-6">
+            <div class="relative">
+              <img
+                src="./f1.jpg"
+                alt="Customer photo"
+                class="w-20 h-20 rounded-full border-4 border-yellow-400 object-cover"
+              />
+              <div
+                class="absolute -top-2 left-1/2 transform -translate-x-1/2 bg-gray-900 w-4 h-4 rotate-45"
+              ></div>
+            </div>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-semibold text-white">Moana Michell</h3>
+            <p class="text-gray-400 text-sm">magna aliqua</p>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="relative bg-gray-900 p-8 rounded-2xl shadow-lg">
+          <p class="text-gray-300 mb-6">
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam."
+          </p>
+          <div class="flex items-center justify-center mt-6">
+            <div class="relative">
+              <img
+                src="./f2.jpg"
+                alt="Customer photo"
+                class="w-20 h-20 rounded-full border-4 border-yellow-400 object-cover"
+              />
+              <div
+                class="absolute -top-2 left-1/2 transform -translate-x-1/2 bg-gray-900 w-4 h-4 rotate-45"
+              ></div>
+            </div>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-semibold text-white">Mike Hamell</h3>
+            <p class="text-gray-400 text-sm">magna aliqua</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🔸 Pagination buttons -->
+      <div class="flex justify-center mt-10 space-x-4">
+        <button
+          class="w-10 h-10 flex items-center justify-center bg-yellow-400 text-black rounded-full hover:bg-yellow-500"
+        >
+          &lt;
+        </button>
+        <button
+          class="w-10 h-10 flex items-center justify-center bg-yellow-400 text-black rounded-full hover:bg-yellow-500"
+        >
+          &gt;
+        </button>
+      </div>
+    </section>
+
+    <!-- 🔹 Footer -->
+    <footer class="bg-gray-950 py-16 text-gray-300">
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-6 text-center md:text-left"
+      >
+        <!-- Contact -->
+        <div>
+          <h3 class="text-xl font-serif text-white mb-4">Contact Us</h3>
+          <p class="mb-2">📍 Location: Tashkent, Uzbekistan</p>
+          <p class="mb-2">☎️ +01 1234567890</p>
+          <p>✉️ demo@gmail.com</p>
+        </div>
+
+        <!-- Brand -->
+        <div>
+          <h3 class="text-2xl font-serif   mb-4">Feane</h3>
+          <p class="text-sm mb-4">
+            We make the best fast food in town — fresh, tasty, and made with
+            love every day.
+          </p>
+
+        </div>
+
+        <!-- Hours -->
+        <div>
+          <h3 class="text-xl font-serif text-white mb-4">Opening Hours</h3>
+          <p>Everyday</p>
+          <p class=" font-semibold">10.00 AM - 10.00 PM</p>
+        </div>
+      </div>
+
+
+    </footer>
+  </body>
+</html>
